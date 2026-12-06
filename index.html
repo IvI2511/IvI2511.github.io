@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iván Castaño | Portfolio</title>
+    <meta name="description" content="Portfolio de Iván Castaño, estudiante de Ingeniería Matemática e Informática en la UEM: aplicaciones, webs, juegos y análisis de datos.">
+    <link rel="canonical" href="https://ivi2511.github.io/">
+    <meta property="og:title" content="Iván Castaño | Portfolio">
+    <meta property="og:description" content="Portfolio de Iván Castaño, estudiante de Ingeniería Matemática e Informática en la UEM: aplicaciones, webs, juegos y análisis de datos.">
+    <meta property="og:image" content="https://ivi2511.github.io/img/og-portfolio.jpg">
+    <meta property="og:url" content="https://ivi2511.github.io/">
+    <link rel="icon" href="img/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&amp;display=swap">
+  </head>
+
+  <body>
+    <a href="#contenido">Saltar al contenido</a>
+
+    <header>
+      <img src="img/logo.svg" alt="" width="48" height="48">
+      <h1>Iván Castaño</h1>
+      <p>
+        Estudiante de Ingeniería Matemática e Ingeniería Informática.
+        Desarrollo aplicaciones, webs y juegos, y me apasiona el análisis de datos.
+      </p>
+      <nav>
+        <ul>
+          <li><p><a href="index.html">Inicio</a></p></li>
+          <li><p><a href="proyectos.html">Proyectos</a></p></li>
+          <li><p><a href="contacto.html">Contacto</a></p></li>
+          <li><p><a href="sobre-mi.html">Sobre mí</a></p></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="contenido" tabindex="-1">
+      <section id="quien-soy">
+        <h2>Quién soy</h2>
+        <p>
+          Estudio el <strong>doble grado en Ingeniería Matemática Aplicada al
+          Análisis de Datos e Ingeniería Informática</strong> en la Universidad
+          Europea de Madrid, donde estoy cursando tercero. Lo que más me
+          interesa del desarrollo web es que una idea se convierta en algo que
+          la gente usa todos los días: un panel que se abre en el móvil, un
+          formulario que ahorra horas de trabajo o un mapa con el que se
+          entienden los datos de un vistazo.
+        </p>
+        <p>
+          De lo que más orgulloso estoy es de las aplicaciones que hice para
+          la empresa de mi familia, una red de estaciones de servicio en
+          Buenos Aires. Hoy se usan <em>de verdad</em>, cada día: leen las
+          planillas de venta de cada estación, arman los turnos y los francos
+          de más de cien empleados y muestran todo en un panel de control.
+          Con ese trabajo aprendí que un programa no está terminado cuando
+          funciona en mi ordenador, sino cuando lo usa otra persona sin tener
+          que preguntarme nada.
+        </p>
+        <figure>
+          <picture>
+            <source srcset="img/perfil.webp" type="image/webp">
+            <img src="img/perfil.jpg" alt="Foto de Iván Castaño con americana azul marino y camisa celeste" width="200" height="200">
+          </picture>
+          <figcaption>Iván Castaño</figcaption>
+        </figure>
+      </section>
+
+      <section id="habilidades">
+        <h2>Habilidades</h2>
+        <dl>
+          <dt>Python</dt>
+          <dd>
+            Es el lenguaje que más uso. Con él hice aplicaciones de escritorio
+            con wxPython, servidores con Flask, lectura de Excel con openpyxl y
+            un planificador de turnos con OR-Tools.
+          </dd>
+          <dt>HTML, CSS y JavaScript</dt>
+          <dd>
+            Maqueto páginas semánticas y accesibles, y con JavaScript hago
+            paneles interactivos y el juego Ruta 58 con Three.js.
+          </dd>
+          <dt>Análisis de datos</dt>
+          <dd>
+            Limpio, exploro y visualizo datos con pandas, Spark y SQL para
+            sacar conclusiones que sirvan para decidir.
+          </dd>
+          <dt>Bases de datos</dt>
+          <dd>
+            Diseño modelos relacionales y en estrella, y trabajo con SQLite,
+            MySQL y Cassandra. Con Pentaho armo procesos ETL.
+          </dd>
+          <dt>Git y GitHub</dt>
+          <dd>
+            Cada proyecto tiene su propio repositorio, con versiones, etiquetas
+            y publicaciones con instalador.
+          </dd>
+          <dt>Desarrollo con IA</dt>
+          <dd>
+            Trabajo con asistentes de programación como Claude Code para ir más
+            rápido, y siempre reviso y pruebo lo que generan antes de usarlo.
+          </dd>
+        </dl>
+      </section>
+
+      <section id="formacion">
+        <h2>Formación</h2>
+        <table>
+          <caption>Mi formación académica</caption>
+          <thead>
+            <tr>
+              <th scope="col">Centro</th>
+              <th scope="col">Titulación</th>
+              <th scope="col">Años</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Universidad Europea de Madrid</th>
+              <td>Doble grado en Ingeniería Matemática Aplicada al Análisis de Datos e Ingeniería Informática</td>
+              <td>2024 a 2030</td>
+            </tr>
+            <tr>
+              <th scope="row">Grilli Canning College</th>
+              <td>Educación inicial, primaria y secundaria</td>
+              <td>2010 a 2023</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="3">El doble grado está en curso: en 2026-27 hago tercero.</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+
+      <section id="destacados">
+        <h2>Proyectos destacados</h2>
+
+        <article class="proyecto en-curso" data-anio="2026" data-tecnologia="threejs">
+          <h3>Ruta 58</h3>
+          <figure>
+            <img src="img/proyecto-ruta58.jpg" alt="Personaje caminando por una avenida de Canning con el minimapa abajo a la izquierda" width="256" height="144" loading="lazy">
+            <figcaption>Ruta 58, un juego de mundo abierto en el navegador</figcaption>
+          </figure>
+          <p>
+            Un juego de mundo abierto ambientado en Canning (Buenos Aires) a
+            escala real, construido con datos de OpenStreetMap. Se puede
+            caminar, manejar distintos autos, jugar con mando de PS4 y compartir
+            partida en red local con hasta ocho jugadores.
+          </p>
+          <a href="proyectos.html#ruta58">Ver la ficha de Ruta 58</a>
+        </article>
+
+        <article class="proyecto" data-anio="2026" data-tecnologia="python">
+          <h3>Control Estaciones</h3>
+          <figure>
+            <img src="img/proyecto-control-estaciones.jpg" alt="Panel de control diario con el combustible vendido, la facturación y una tarjeta por estación" width="256" height="160" loading="lazy">
+            <figcaption>El panel de control diario de las estaciones</figcaption>
+          </figure>
+          <p>
+            Un panel de control para el dueño de una red de estaciones de
+            servicio. Lee las planillas de venta que manda cada estación, cruza
+            la información y muestra en una sola pantalla las ventas, la
+            facturación y las estaciones a las que les falta mandar algo.
+          </p>
+          <a href="proyectos.html#control-estaciones">Ver la ficha de Control Estaciones</a>
+        </article>
+
+        <article class="proyecto en-curso" data-anio="2026" data-tecnologia="python">
+          <h3>SignLens</h3>
+          <figure>
+            <img src="img/proyecto-signlens.jpg" alt="Pantalla de cursos de SignLens con los niveles de vocales, consonantes y palabras" width="256" height="160" loading="lazy">
+            <figcaption>SignLens, aprender lengua de signos con la cámara</figcaption>
+          </figure>
+          <p>
+            Una aplicación para aprender lengua de signos española con la
+            webcam. Te muestra una seña, la haces delante de la cámara y la
+            aplicación te dice si está bien o qué tienes que corregir, por
+            ejemplo, que estires el índice o que subas la mano.
+          </p>
+          <a href="proyectos.html#signlens">Ver la ficha de SignLens</a>
+        </article>
+      </section>
+    </main>
+
+    <aside>
+      <p>Disponible para prácticas desde <time datetime="2027-02">febrero de 2027</time>.</p>
+      <p>Última actualización: <time datetime="2026-11-22">22 de noviembre de 2026</time>.</p>
+    </aside>
+
+    <footer>
+      <address>
+        <a href="mailto:castaivi@gmail.com?subject=Contacto%20desde%20tu%20portfolio">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          Escríbeme a castaivi@gmail.com
+        </a>
+      </address>
+      <ul>
+        <li><p>
+          <a href="https://github.com/IvI2511" target="_blank" rel="noopener">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            GitHub de Iván Castaño
+          </a>
+        </p></li>
+        <li><p>
+          <a href="https://www.linkedin.com/in/ivan-david-castano/" target="_blank" rel="noopener">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn de Iván Castaño
+          </a>
+        </p></li>
+      </ul>
+      <p><small>© 2026 Iván Castaño. Todos los derechos reservados.</small></p>
+    </footer>
+  </body>
+</html>

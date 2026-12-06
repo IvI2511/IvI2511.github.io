@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyectos | Iván Castaño</title>
+    <meta name="description" content="Once proyectos reales de Iván Castaño: webs, aplicaciones de gestión para empresas, juegos, inteligencia artificial y análisis de datos.">
+    <link rel="canonical" href="https://ivi2511.github.io/proyectos.html">
+    <meta property="og:title" content="Proyectos | Iván Castaño">
+    <meta property="og:description" content="Once proyectos reales de Iván Castaño: webs, aplicaciones de gestión para empresas, juegos, inteligencia artificial y análisis de datos.">
+    <meta property="og:image" content="https://ivi2511.github.io/img/og-portfolio.jpg">
+    <meta property="og:url" content="https://ivi2511.github.io/proyectos.html">
+    <link rel="icon" href="img/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&amp;display=swap">
+  </head>
+
+  <body>
+    <a href="#contenido">Saltar al contenido</a>
+
+    <header>
+      <img src="img/logo.svg" alt="" width="48" height="48">
+      <h1>Iván Castaño</h1>
+      <p>
+        Estudiante de Ingeniería Matemática e Ingeniería Informática.
+        Desarrollo aplicaciones, webs y juegos, y me apasiona el análisis de datos.
+      </p>
+      <nav>
+        <ul>
+          <li><p><a href="index.html">Inicio</a></p></li>
+          <li><p><a href="proyectos.html">Proyectos</a></p></li>
+          <li><p><a href="contacto.html">Contacto</a></p></li>
+          <li><p><a href="sobre-mi.html">Sobre mí</a></p></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="contenido" tabindex="-1">
+      <h2>Proyectos</h2>
+      <ul>
+        <li><p><a href="#web">Web</a></p></li>
+        <li><p><a href="#gestion">Aplicaciones de gestión</a></p></li>
+        <li><p><a href="#juegos-ia">Juegos e inteligencia artificial</a></p></li>
+        <li><p><a href="#datos">Datos</a></p></li>
+        <li><p><a href="#como-trabajo">Cómo trabajo</a></p></li>
+        <li><p><a href="#resumen">Resumen de proyectos</a></p></li>
+      </ul>
+      <p>
+        Estos son los proyectos en los que trabajé, algunos para la
+        universidad y otros para clientes reales. De cada uno cuento qué hace,
+        qué aprendí y con qué tecnologías está hecho.
+      </p>
+
+      <section id="web">
+        <h3>Web</h3>
+
+        <article class="proyecto" id="idc-studios-web" data-anio="2026" data-tecnologia="html">
+          <h4>Web de IDC Studios</h4>
+          <figure>
+            <img src="img/proyecto-idc-studios-web.jpg" alt="Tarjeta de la web de IDC Studios con el lema Aplicaciones y webs a medida y sus cifras de proyectos" width="256" height="134">
+            <figcaption>La tarjeta que aparece al compartir idcstudios.com</figcaption>
+          </figure>
+          <p>
+            La web de IDC Studios, mi estudio de desarrollo: cuenta qué hago y
+            para quién, muestra los trabajos más importantes y tiene una página
+            con todos los proyectos y su estado. Está escrita a mano, sin
+            frameworks, e incluye un panel privado para cambiar los textos sin
+            tocar el código. Con ella aprendí a preparar una web para que se vea
+            bien al compartirla (Open Graph, mapa del sitio) y a publicarla en
+            Cloudflare.
+          </p>
+          <ul>
+            <li>HTML, CSS y JavaScript</li>
+            <li>Cloudflare Workers</li>
+            <li>Open Graph y SEO</li>
+          </ul>
+          <p>
+            <a href="https://idcstudios.com" target="_blank" rel="noopener">Visitar la web de IDC Studios</a>
+          </p>
+        </article>
+
+        <article class="proyecto" id="grupos-padel" data-anio="2026" data-tecnologia="javascript">
+          <h4>Grupos Pádel</h4>
+          <figure>
+            <img src="img/proyecto-grupos-padel.jpg" alt="Pantalla de inicio de Grupos Pádel con un buscador y la lista de clubes para elegir" width="256" height="160" loading="lazy">
+            <figcaption>La entrada a Grupos Pádel: cada alumno elige su club</figcaption>
+          </figure>
+          <p>
+            Una aplicación web para las escuelas de pádel: organiza los grupos
+            de entrenamiento, las clases y las recuperaciones de cada alumno.
+            Cada persona entra con su cuenta y ve lo que le toca según su papel
+            (alumno, profesor o administrador del club), y varios clubes
+            comparten la misma aplicación sin ver los datos de los demás. La
+            parte difícil, repartir a los alumnos en grupos, la resuelve un
+            programa en Python. Aprendí a separar los datos de cada cliente con
+            seguridad a nivel de fila en PostgreSQL.
+          </p>
+          <ul>
+            <li>HTML, CSS y JavaScript</li>
+            <li>Cloudflare Workers</li>
+            <li>PostgreSQL</li>
+            <li>Python (cálculo de grupos)</li>
+          </ul>
+          <p>
+            <a href="https://padel.idcstudios.com" target="_blank" rel="noopener">Abrir Grupos Pádel</a>
+          </p>
+        </article>
+
+        <article class="proyecto" id="panel-movil" data-anio="2026" data-tecnologia="javascript">
+          <h4>Panel Estaciones para el móvil</h4>
+          <figure>
+            <img src="img/proyecto-panel-movil.jpg" alt="Panel de las estaciones en el móvil con los litros del día, el GNC vendido y una tarjeta por estación" width="256" height="454" loading="lazy">
+            <figcaption>El panel de las estaciones en la pantalla del móvil</figcaption>
+          </figure>
+          <p>
+            La versión para el móvil del panel de control de las estaciones. Es
+            una página estática publicada en GitHub Pages que no guarda ningún
+            dato: al abrirla con el enlace privado, descarga los números que
+            publica cada mañana la automatización y los dibuja. Se puede instalar
+            como una aplicación más del teléfono. Aprendí a hacer una web
+            progresiva (PWA) y a publicar datos sin exponerlos.
+          </p>
+          <ul>
+            <li>HTML, CSS y JavaScript</li>
+            <li>PWA (service worker y manifiesto)</li>
+            <li>GitHub Pages</li>
+          </ul>
+          <p>
+            <a href="https://github.com/IvI2511/panel-movil" target="_blank" rel="noopener">Ver el repositorio del panel móvil en GitHub</a>
+          </p>
+        </article>
+      </section>
+
+      <section id="gestion">
+        <h3>Aplicaciones de gestión</h3>
+
+        <article class="proyecto" id="control-estaciones" data-anio="2026" data-tecnologia="python">
+          <h4>Control Estaciones</h4>
+          <figure>
+            <img src="img/proyecto-control-estaciones.jpg" alt="Panel de control diario con el combustible vendido, la facturación y una tarjeta por estación" width="256" height="160" loading="lazy">
+            <figcaption>El panel de control diario, con una tarjeta por estación</figcaption>
+          </figure>
+          <p>
+            Un panel de control para la red de estaciones de servicio de mi
+            familia. Cada estación manda por correo su planilla de venta diaria;
+            la aplicación las lee, cruza los datos y muestra en una pantalla los
+            litros vendidos, la facturación, la comparación con el mes anterior
+            y qué estaciones todavía no mandaron su planilla. Todas las mañanas
+            una automatización publica además una versión para el móvil.
+            Aprendí a leer hojas de cálculo que cada estación rellena a su
+            manera y a mostrar solo lo que hace falta para decidir rápido.
+          </p>
+          <ul>
+            <li>Python y Flask</li>
+            <li>openpyxl (Excel)</li>
+            <li>HTML, CSS y JavaScript</li>
+            <li>GitHub Actions y GitHub Pages</li>
+          </ul>
+        </article>
+
+        <article class="proyecto" id="francos" data-anio="2026" data-tecnologia="python">
+          <h4>Francos</h4>
+          <figure>
+            <img src="img/proyecto-francos.jpg" alt="Calendario mensual de turnos con los días de trabajo y los francos de cada empleado en colores" width="256" height="139" loading="lazy">
+            <figcaption>El calendario de turnos y francos que genera la aplicación</figcaption>
+          </figure>
+          <p>
+            Una aplicación de escritorio que arma automáticamente los turnos y
+            los días libres (francos) de los empleados de las estaciones. Tiene
+            que cumplir muchas reglas a la vez: el mínimo de personas por turno,
+            un domingo libre al mes, dos días de trabajo entre franco y franco,
+            los feriados y los francos que se deben de meses anteriores. Para
+            resolverlo usé un solver de optimización, y el resultado sale en PDF
+            y en una imagen lista para mandar por WhatsApp. Fue mi primer
+            contacto con la programación con restricciones.
+          </p>
+          <ul>
+            <li>Python y wxPython</li>
+            <li>OR-Tools (CP-SAT)</li>
+            <li>SQLite</li>
+            <li>Generación de PDF</li>
+          </ul>
+        </article>
+
+        <article class="proyecto" id="presupuestos" data-anio="2026" data-tecnologia="python">
+          <h4>Presupuestos M&amp;M Los Hermanos</h4>
+          <figure>
+            <img src="img/proyecto-presupuestos.jpg" alt="Presupuesto en PDF de M&amp;M Los Hermanos para un portón corredizo, con la foto del trabajo" width="256" height="373" loading="lazy">
+            <figcaption>Un presupuesto generado por la aplicación para una herrería</figcaption>
+          </figure>
+          <p>
+            Una aplicación para M&amp;M Los Hermanos, una herrería artesanal que
+            fabrica portones, rejas y estructuras metálicas. Genera presupuestos
+            en PDF con plantillas y fotos de los trabajos, y después sigue cada
+            venta: en qué estado está, las fases de fabricación, los cobros y la
+            agenda. Aprendí a convertir plantillas HTML en PDF y a pensar una
+            aplicación desde el día a día de un negocio pequeño.
+          </p>
+          <ul>
+            <li>Python y Streamlit</li>
+            <li>Jinja2 (plantillas)</li>
+            <li>Playwright (PDF)</li>
+            <li>SQLite</li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="juegos-ia">
+        <h3>Juegos e inteligencia artificial</h3>
+
+        <article class="proyecto en-curso" id="ruta58" data-anio="2026" data-tecnologia="threejs">
+          <h4>Ruta 58 <mark>En curso</mark></h4>
+          <figure>
+            <img src="img/proyecto-ruta58.jpg" alt="Personaje caminando por una avenida de Canning con el minimapa abajo a la izquierda" width="256" height="144" loading="lazy">
+            <figcaption>Una avenida de Canning recreada a escala real</figcaption>
+          </figure>
+          <p>
+            Un juego de mundo abierto en el navegador ambientado en Canning
+            (Buenos Aires), el lugar donde crecí. Las calles y los edificios
+            salen de OpenStreetMap, así que el mapa está a escala real. Se puede
+            caminar y manejar, hay tránsito, peatones, ciclo de día y noche,
+            minijuegos como el truco y partidas en red local con hasta ocho
+            jugadores. Aprendí a trabajar con gráficos 3D, física y
+            comunicación en tiempo real con WebSockets.
+          </p>
+          <ul>
+            <li>JavaScript</li>
+            <li>Three.js</li>
+            <li>Rapier (motor de física)</li>
+            <li>Vite</li>
+            <li>WebSockets</li>
+          </ul>
+        </article>
+
+        <article class="proyecto en-curso" id="signlens" data-anio="2026" data-tecnologia="python">
+          <h4>SignLens <mark>En curso</mark></h4>
+          <figure>
+            <img src="img/proyecto-signlens.jpg" alt="Pantalla de cursos de SignLens con los niveles de vocales, consonantes y palabras" width="256" height="160" loading="lazy">
+            <figcaption>Los cursos de SignLens, del deletreo a las primeras palabras</figcaption>
+          </figure>
+          <p>
+            Una aplicación para aprender lengua de signos española con la
+            webcam, nacida como proyecto de la asignatura de Dirección
+            Estratégica. Muestra una seña, la haces delante de la cámara y te
+            dice si está bien o qué corregir (“estira el índice”, “sube la
+            mano”). Tiene cursos, juegos y un traductor. Aprendí a usar visión
+            artificial para detectar las manos y a diseñar una interfaz pensada
+            primero para el móvil.
+          </p>
+          <ul>
+            <li>Python</li>
+            <li>MediaPipe y OpenCV</li>
+            <li>HTML, CSS y JavaScript</li>
+            <li>pywebview</li>
+          </ul>
+        </article>
+
+        <article class="proyecto en-curso" id="francos-fichaje" data-anio="2026" data-tecnologia="python">
+          <h4>Francos 2.0: fichaje con la cara <mark>En curso</mark></h4>
+          <figure>
+            <img src="img/proyecto-francos-fichaje.jpg" alt="Pantalla de fichaje que reconoce la cara de una empleada de prueba y la saluda por su nombre" width="256" height="286" loading="lazy">
+            <figcaption>El fichaje reconoce la cara y saluda al empleado</figcaption>
+          </figure>
+          <p>
+            La continuación de Francos: un sistema de presentismo para las
+            estaciones en el que cada empleado ficha la entrada y la salida
+            mirando a la cámara. Para que no se pueda engañar con una foto, pide
+            un gesto al azar, por ejemplo, mirar a la izquierda. Funciona en la
+            red local de la estación, y cada equipo de fichaje se vincula con un
+            código de un solo uso. Aprendí reconocimiento facial y a pensar
+            primero en la privacidad de los empleados.
+          </p>
+          <ul>
+            <li>Python</li>
+            <li>Reconocimiento facial</li>
+            <li>Red local con vinculación por código</li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="datos">
+        <h3>Datos</h3>
+
+        <article class="proyecto" id="pentaho-mcp" data-anio="2026" data-tecnologia="java">
+          <h4>Pentaho Live</h4>
+          <figure>
+            <img src="img/proyecto-pentaho-mcp.jpg" alt="Transformación de Pentaho Spoon con los pasos de carga de la tabla de hechos de ventas" width="256" height="157" loading="lazy">
+            <figcaption>Una transformación ETL construida en Spoon con Pentaho Live</figcaption>
+          </figure>
+          <p>
+            Un complemento para Pentaho Data Integration (Spoon), la herramienta
+            de ETL que usamos en Big Data. Arranca un servidor MCP local para que
+            un asistente de IA construya las transformaciones en directo
+            mientras las ves aparecer en pantalla: añade los pasos, los conecta,
+            los valida y los ejecuta, y todo se puede deshacer con Ctrl+Z.
+            Además documenta cada transformación en un informe. Es de código
+            abierto y fue mi primer proyecto publicado para cualquiera.
+          </p>
+          <ul>
+            <li>Java</li>
+            <li>Pentaho Data Integration 9.4</li>
+            <li>Model Context Protocol (MCP)</li>
+          </ul>
+          <p>
+            <a href="https://github.com/IvI2511/pentaho-mcp" target="_blank" rel="noopener">Ver el repositorio de Pentaho Live en GitHub</a>
+          </p>
+        </article>
+
+        <article class="proyecto en-curso" id="aruba" data-anio="2026" data-tecnologia="python">
+          <h4>Aruba Data Explorer <mark>En curso</mark></h4>
+          <figure>
+            <img src="img/proyecto-aruba.jpg" alt="Mapa 3D de una zona de Aruba con una calle cortada marcada y el tráfico desviado" width="256" height="160" loading="lazy">
+            <figcaption>El gemelo digital de Aruba mostrando una calle cortada</figcaption>
+          </figure>
+          <p>
+            El proyecto de Big Data I, en un equipo de cinco: explorar los datos
+            de sensores, tráfico y eventos de la isla de Aruba que da una API
+            del cliente. Descargamos y analizamos los datos, montamos un lago de
+            datos por capas y un modelo en estrella, y lo mostramos en un
+            gemelo digital: un mapa 3D de la isla con una línea de tiempo.
+            Aprendí a trabajar con datos sucios de verdad y a contar lo que
+            dicen a alguien que no es técnico.
+          </p>
+          <ul>
+            <li>Python y pandas</li>
+            <li>Apache Spark</li>
+            <li>MySQL (modelo en estrella)</li>
+            <li>JavaScript (mapa 3D)</li>
+          </ul>
+          <p>
+            <a href="https://proyectobigdata1.idcstudios.com" target="_blank" rel="noopener">Abrir Aruba Data Explorer</a>
+          </p>
+        </article>
+      </section>
+
+      <section id="como-trabajo">
+        <h3>Cómo trabajo</h3>
+        <ol>
+          <li>Escucho a quien va a usar la aplicación y anoto qué problema tiene que resolver.</li>
+          <li>
+            Diseño antes de programar:
+            <ul>
+              <li>qué pantallas o páginas hacen falta;</li>
+              <li>qué datos entran y qué tiene que salir;</li>
+              <li>una maqueta rápida para validarla con el usuario.</li>
+            </ul>
+          </li>
+          <li>Programo por partes pequeñas, cada una en su repositorio de Git.</li>
+          <li>Pruebo con datos reales y con pruebas automáticas.</li>
+          <li>Publico una versión, recojo lo que falla y vuelvo a empezar.</li>
+        </ol>
+      </section>
+
+      <section id="resumen">
+        <h3>Resumen de proyectos</h3>
+        <table>
+          <caption>Todos mis proyectos</caption>
+          <thead>
+            <tr>
+              <th scope="col">Proyecto</th>
+              <th scope="col">Categoría</th>
+              <th scope="col">Año</th>
+              <th scope="col">Tecnología</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Web de IDC Studios</th><td>Web</td><td>2026</td><td>HTML, CSS y JavaScript</td></tr>
+            <tr><th scope="row">Grupos Pádel</th><td>Web</td><td>2026</td><td>JavaScript</td></tr>
+            <tr><th scope="row">Panel Estaciones para el móvil</th><td>Web</td><td>2026</td><td>JavaScript</td></tr>
+            <tr><th scope="row">Control Estaciones</th><td>Aplicaciones de gestión</td><td>2026</td><td>Python</td></tr>
+            <tr><th scope="row">Francos</th><td>Aplicaciones de gestión</td><td>2026</td><td>Python</td></tr>
+            <tr><th scope="row">Presupuestos M&amp;M Los Hermanos</th><td>Aplicaciones de gestión</td><td>2026</td><td>Python</td></tr>
+            <tr><th scope="row">Ruta 58</th><td>Juegos e inteligencia artificial</td><td>2026</td><td>Three.js</td></tr>
+            <tr><th scope="row">SignLens</th><td>Juegos e inteligencia artificial</td><td>2026</td><td>Python</td></tr>
+            <tr><th scope="row">Francos 2.0: fichaje con la cara</th><td>Juegos e inteligencia artificial</td><td>2026</td><td>Python</td></tr>
+            <tr><th scope="row">Pentaho Live</th><td>Datos</td><td>2026</td><td>Java</td></tr>
+            <tr><th scope="row">Aruba Data Explorer</th><td>Datos</td><td>2026</td><td>Python</td></tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="4">Total: 11 proyectos en 4 categorías</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+    </main>
+
+    <footer>
+      <address>
+        <a href="mailto:castaivi@gmail.com?subject=Contacto%20desde%20tu%20portfolio">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          Escríbeme a castaivi@gmail.com
+        </a>
+      </address>
+      <ul>
+        <li><p>
+          <a href="https://github.com/IvI2511" target="_blank" rel="noopener">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            GitHub de Iván Castaño
+          </a>
+        </p></li>
+        <li><p>
+          <a href="https://www.linkedin.com/in/ivan-david-castano/" target="_blank" rel="noopener">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn de Iván Castaño
+          </a>
+        </p></li>
+      </ul>
+      <p><small>© 2026 Iván Castaño. Todos los derechos reservados.</small></p>
+    </footer>
+  </body>
+</html>
