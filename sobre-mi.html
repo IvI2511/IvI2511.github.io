@@ -13,32 +13,38 @@
     <link rel="icon" href="img/favicon.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
   </head>
 
   <body>
-    <a href="#contenido">Saltar al contenido</a>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
 
-    <header>
-      <img src="img/logo.svg" alt="" width="48" height="48">
-      <h1>Iván Castaño</h1>
-      <p>
-        Estudiante de Ingeniería Matemática e Ingeniería Informática.
-        Desarrollo aplicaciones, webs y juegos, y me apasiona el análisis de datos.
-      </p>
-      <nav>
-        <ul>
-          <li><p><a href="index.html">Inicio</a></p></li>
-          <li><p><a href="proyectos.html">Proyectos</a></p></li>
-          <li><p><a href="contacto.html">Contacto</a></p></li>
-          <li><p><a href="sobre-mi.html">Sobre mí</a></p></li>
-        </ul>
-      </nav>
+    <header class="cabecera">
+      <div class="contenedor cabecera-interior">
+        <div class="marca">
+          <img class="marca-logo" src="img/logo.svg" alt="" width="48" height="48">
+          <h1 class="marca-nombre">Iván Castaño</h1>
+          <p class="marca-lema">
+            Estudiante de Ingeniería Matemática e Ingeniería Informática.
+            Desarrollo aplicaciones, webs y juegos, y me apasiona el análisis de datos.
+          </p>
+        </div>
+        <nav class="navegacion">
+          <ul class="menu">
+            <li><p><a href="index.html">Inicio</a></p></li>
+            <li><p><a href="proyectos.html">Proyectos</a></p></li>
+            <li><p><a href="contacto.html">Contacto</a></p></li>
+            <li><p><a href="sobre-mi.html" aria-current="page">Sobre mí</a></p></li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
-    <main id="contenido" tabindex="-1">
+    <main class="contenedor contenido" id="contenido" tabindex="-1">
       <h2>Sobre mí</h2>
 
-      <section id="trayectoria">
+      <div class="rejilla-sobre-mi">
+      <section class="zona-trayectoria" id="trayectoria">
         <h3>Mi trayectoria</h3>
         <p>
           Siempre me gustaron la ciencia y las computadoras, y programar me
@@ -59,7 +65,7 @@
           cerca y notas enseguida cuánto le cambia el día una aplicación bien
           hecha.
         </p>
-        <figure>
+        <figure class="cita">
           <blockquote cite="https://idcstudios.com">
             <p>El esfuerzo no se negocia.</p>
           </blockquote>
@@ -67,9 +73,9 @@
         </figure>
       </section>
 
-      <section id="linea-de-tiempo">
+      <section class="zona-linea" id="linea-de-tiempo">
         <h3>Línea de tiempo</h3>
-        <ol>
+        <ol class="linea-tiempo">
           <li><time datetime="2019-11">Noviembre de 2019</time>: termino mi corto en stop motion para la certificación de medios audiovisuales de la UTN.</li>
           <li><time datetime="2022-05">Mayo de 2022</time>: empiezo CS50P, el curso de Python de Harvard, y escribo mis primeros programas.</li>
           <li><time datetime="2023-09">Septiembre de 2023</time>: empiezo CS50x, donde hago mis primeras páginas web con HTML, CSS y JavaScript.</li>
@@ -81,10 +87,10 @@
         </ol>
       </section>
 
-      <section id="multimedia">
+      <section class="zona-multimedia" id="multimedia">
         <h3>Multimedia</h3>
         <h4>Una pequeña invasión, mi corto en stop motion</h4>
-        <iframe src="https://www.youtube-nocookie.com/embed/8EGpiQykGAg"
+        <iframe class="video" src="https://www.youtube-nocookie.com/embed/8EGpiQykGAg"
                 title="Vídeo: Una pequeña invasión, corto en stop motion de Iván Castaño y Maty (2019)"
                 width="304" height="171" allowfullscreen></iframe>
         <p>
@@ -95,7 +101,7 @@
         </p>
 
         <h4>El discurso de graduación de Gwen Stacy</h4>
-        <iframe src="https://www.youtube-nocookie.com/embed/FE8O0Kii5W4"
+        <iframe class="video" src="https://www.youtube-nocookie.com/embed/FE8O0Kii5W4"
                 title="Vídeo: discurso de graduación de Gwen Stacy en The Amazing Spider-Man 2"
                 width="304" height="171" allowfullscreen></iframe>
         <p>
@@ -111,9 +117,9 @@
         </p>
       </section>
 
-      <section id="preguntas">
+      <section class="zona-preguntas" id="preguntas">
         <h3>Preguntas frecuentes</h3>
-        <details open>
+        <details class="pregunta" open>
           <summary><h4>¿Cuál es tu filosofía de trabajo?</h4></summary>
           <p>
             El esfuerzo no se negocia: en todo lo que hago intento dar lo mejor
@@ -123,14 +129,14 @@
             inteligencia es haber trabajado mucho antes.
           </p>
         </details>
-        <details>
+        <details class="pregunta">
           <summary><h4>¿Buscas prácticas?</h4></summary>
           <p>
             Sí, desde febrero de 2027, en desarrollo de software o en análisis
             de datos. Puedo trabajar en Madrid o en remoto.
           </p>
         </details>
-        <details>
+        <details class="pregunta">
           <summary><h4>¿Con qué tecnologías trabajas?</h4></summary>
           <p>
             Sobre todo con Python, para aplicaciones de escritorio, servidores y
@@ -138,7 +144,7 @@
             uso SQL, Git y GitHub en todos mis proyectos.
           </p>
         </details>
-        <details>
+        <details class="pregunta">
           <summary><h4>¿Haces proyectos a medida?</h4></summary>
           <p>
             Sí, con IDC Studios hago aplicaciones y webs a medida para pequeñas
@@ -146,11 +152,11 @@
             de contacto.
           </p>
         </details>
-        <details>
+        <details class="pregunta">
           <summary><h4>¿Qué idiomas hablas?</h4></summary>
           <p>Español como lengua materna, inglés con nivel C1 y portugués.</p>
         </details>
-        <details>
+        <details class="pregunta">
           <summary><h4>¿Usas inteligencia artificial para programar?</h4></summary>
           <p>
             Sí. Trabajo con asistentes como Claude Code para ir más rápido,
@@ -160,32 +166,34 @@
         </details>
       </section>
 
-      <section id="nivel">
+      <section class="zona-nivel" id="nivel">
         <h3>Nivel</h3>
         <p>Del 1 al 5, cuánto domino las tecnologías que más uso.</p>
-        <p>
+        <p class="nivel">
           <label for="nivel-python">Python</label>
           <meter id="nivel-python" min="1" max="5" value="4">4 de 5</meter>
         </p>
-        <p>
+        <p class="nivel">
           <label for="nivel-web">HTML, CSS y JavaScript</label>
           <meter id="nivel-web" min="1" max="5" value="3">3 de 5</meter>
         </p>
-        <p>
+        <p class="nivel">
           <label for="nivel-sql">SQL y bases de datos</label>
           <meter id="nivel-sql" min="1" max="5" value="3">3 de 5</meter>
         </p>
       </section>
+      </div>
     </main>
 
-    <footer>
-      <address>
+    <footer class="pie">
+      <div class="contenedor pie-interior">
+      <address class="pie-contacto">
         <a href="mailto:castaivi@gmail.com?subject=Contacto%20desde%20tu%20portfolio">
           <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
           Escríbeme a castaivi@gmail.com
         </a>
       </address>
-      <ul>
+      <ul class="redes">
         <li><p>
           <a href="https://github.com/IvI2511" target="_blank" rel="noopener">
             <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
@@ -199,7 +207,8 @@
           </a>
         </p></li>
       </ul>
-      <p><small>© 2026 Iván Castaño. Todos los derechos reservados.</small></p>
+      <p class="pie-legal"><small>© 2026 Iván Castaño. Todos los derechos reservados.</small></p>
+      </div>
     </footer>
   </body>
 </html>

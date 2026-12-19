@@ -13,31 +13,36 @@
     <link rel="icon" href="img/favicon.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
   </head>
 
   <body>
-    <a href="#contenido">Saltar al contenido</a>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
 
-    <header>
-      <img src="img/logo.svg" alt="" width="48" height="48">
-      <h1>Iván Castaño</h1>
-      <p>
-        Estudiante de Ingeniería Matemática e Ingeniería Informática.
-        Desarrollo aplicaciones, webs y juegos, y me apasiona el análisis de datos.
-      </p>
-      <nav>
-        <ul>
-          <li><p><a href="index.html">Inicio</a></p></li>
-          <li><p><a href="proyectos.html">Proyectos</a></p></li>
-          <li><p><a href="contacto.html">Contacto</a></p></li>
-          <li><p><a href="sobre-mi.html">Sobre mí</a></p></li>
-        </ul>
-      </nav>
+    <header class="cabecera">
+      <div class="contenedor cabecera-interior">
+        <div class="marca">
+          <img class="marca-logo" src="img/logo.svg" alt="" width="48" height="48">
+          <h1 class="marca-nombre">Iván Castaño</h1>
+          <p class="marca-lema">
+            Estudiante de Ingeniería Matemática e Ingeniería Informática.
+            Desarrollo aplicaciones, webs y juegos, y me apasiona el análisis de datos.
+          </p>
+        </div>
+        <nav class="navegacion">
+          <ul class="menu">
+            <li><p><a href="index.html">Inicio</a></p></li>
+            <li><p><a href="proyectos.html" aria-current="page">Proyectos</a></p></li>
+            <li><p><a href="contacto.html">Contacto</a></p></li>
+            <li><p><a href="sobre-mi.html">Sobre mí</a></p></li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
-    <main id="contenido" tabindex="-1">
+    <main class="contenedor contenido" id="contenido" tabindex="-1">
       <h2>Proyectos</h2>
-      <ul>
+      <ul class="indice">
         <li><p><a href="#web">Web</a></p></li>
         <li><p><a href="#gestion">Aplicaciones de gestión</a></p></li>
         <li><p><a href="#juegos-ia">Juegos e inteligencia artificial</a></p></li>
@@ -51,10 +56,10 @@
         qué aprendí y con qué tecnologías está hecho.
       </p>
 
-      <section id="web">
+      <section class="proyectos" id="web">
         <h3>Web</h3>
 
-        <article class="proyecto" id="idc-studios-web" data-anio="2026" data-tecnologia="html">
+        <article class="proyecto tarjeta-proyecto" id="idc-studios-web" data-anio="2026" data-tecnologia="html">
           <h4>Web de IDC Studios</h4>
           <figure>
             <img src="img/proyecto-idc-studios-web.jpg" alt="Tarjeta de la web de IDC Studios con el lema Aplicaciones y webs a medida y sus cifras de proyectos" width="256" height="134">
@@ -69,17 +74,17 @@
             bien al compartirla (Open Graph, mapa del sitio) y a publicarla en
             Cloudflare.
           </p>
-          <ul>
+          <ul class="etiquetas">
             <li>HTML, CSS y JavaScript</li>
             <li>Cloudflare Workers</li>
             <li>Open Graph y SEO</li>
           </ul>
-          <p>
+          <p class="tarjeta-enlace">
             <a href="https://idcstudios.com" target="_blank" rel="noopener">Visitar la web de IDC Studios</a>
           </p>
         </article>
 
-        <article class="proyecto" id="grupos-padel" data-anio="2026" data-tecnologia="javascript">
+        <article class="proyecto tarjeta-proyecto" id="grupos-padel" data-anio="2026" data-tecnologia="javascript">
           <h4>Grupos Pádel</h4>
           <figure>
             <img src="img/proyecto-grupos-padel.jpg" alt="Pantalla de inicio de Grupos Pádel con un buscador y la lista de clubes para elegir" width="256" height="160" loading="lazy">
@@ -95,18 +100,18 @@
             programa en Python. Aprendí a separar los datos de cada cliente con
             seguridad a nivel de fila en PostgreSQL.
           </p>
-          <ul>
+          <ul class="etiquetas">
             <li>HTML, CSS y JavaScript</li>
             <li>Cloudflare Workers</li>
             <li>PostgreSQL</li>
             <li>Python (cálculo de grupos)</li>
           </ul>
-          <p>
+          <p class="tarjeta-enlace">
             <a href="https://padel.idcstudios.com" target="_blank" rel="noopener">Abrir Grupos Pádel</a>
           </p>
         </article>
 
-        <article class="proyecto" id="panel-movil" data-anio="2026" data-tecnologia="javascript">
+        <article class="proyecto tarjeta-proyecto" id="panel-movil" data-anio="2026" data-tecnologia="javascript">
           <h4>Panel Estaciones para el móvil</h4>
           <figure>
             <img src="img/proyecto-panel-movil.jpg" alt="Panel de las estaciones en el móvil con los litros del día, el GNC vendido y una tarjeta por estación" width="256" height="454" loading="lazy">
@@ -120,21 +125,21 @@
             como una aplicación más del teléfono. Aprendí a hacer una web
             progresiva (PWA) y a publicar datos sin exponerlos.
           </p>
-          <ul>
+          <ul class="etiquetas">
             <li>HTML, CSS y JavaScript</li>
             <li>PWA (service worker y manifiesto)</li>
             <li>GitHub Pages</li>
           </ul>
-          <p>
+          <p class="tarjeta-enlace">
             <a href="https://github.com/IvI2511/panel-movil" target="_blank" rel="noopener">Ver el repositorio del panel móvil en GitHub</a>
           </p>
         </article>
       </section>
 
-      <section id="gestion">
+      <section class="proyectos" id="gestion">
         <h3>Aplicaciones de gestión</h3>
 
-        <article class="proyecto" id="control-estaciones" data-anio="2026" data-tecnologia="python">
+        <article class="proyecto tarjeta-proyecto" id="control-estaciones" data-anio="2026" data-tecnologia="python">
           <h4>Control Estaciones</h4>
           <figure>
             <img src="img/proyecto-control-estaciones.jpg" alt="Panel de control diario con el combustible vendido, la facturación y una tarjeta por estación" width="256" height="160" loading="lazy">
@@ -150,7 +155,7 @@
             Aprendí a leer hojas de cálculo que cada estación rellena a su
             manera y a mostrar solo lo que hace falta para decidir rápido.
           </p>
-          <ul>
+          <ul class="etiquetas">
             <li>Python y Flask</li>
             <li>openpyxl (Excel)</li>
             <li>HTML, CSS y JavaScript</li>
@@ -158,7 +163,7 @@
           </ul>
         </article>
 
-        <article class="proyecto" id="francos" data-anio="2026" data-tecnologia="python">
+        <article class="proyecto tarjeta-proyecto" id="francos" data-anio="2026" data-tecnologia="python">
           <h4>Francos</h4>
           <figure>
             <img src="img/proyecto-francos.jpg" alt="Calendario mensual de turnos con los días de trabajo y los francos de cada empleado en colores" width="256" height="139" loading="lazy">
@@ -174,7 +179,7 @@
             y en una imagen lista para mandar por WhatsApp. Fue mi primer
             contacto con la programación con restricciones.
           </p>
-          <ul>
+          <ul class="etiquetas">
             <li>Python y wxPython</li>
             <li>OR-Tools (CP-SAT)</li>
             <li>SQLite</li>
@@ -182,7 +187,7 @@
           </ul>
         </article>
 
-        <article class="proyecto" id="presupuestos" data-anio="2026" data-tecnologia="python">
+        <article class="proyecto tarjeta-proyecto" id="presupuestos" data-anio="2026" data-tecnologia="python">
           <h4>Presupuestos M&amp;M Los Hermanos</h4>
           <figure>
             <img src="img/proyecto-presupuestos.jpg" alt="Presupuesto en PDF de M&amp;M Los Hermanos para un portón corredizo, con la foto del trabajo" width="256" height="373" loading="lazy">
@@ -196,7 +201,7 @@
             agenda. Aprendí a convertir plantillas HTML en PDF y a pensar una
             aplicación desde el día a día de un negocio pequeño.
           </p>
-          <ul>
+          <ul class="etiquetas">
             <li>Python y Streamlit</li>
             <li>Jinja2 (plantillas)</li>
             <li>Playwright (PDF)</li>
@@ -205,11 +210,11 @@
         </article>
       </section>
 
-      <section id="juegos-ia">
+      <section class="proyectos" id="juegos-ia">
         <h3>Juegos e inteligencia artificial</h3>
 
-        <article class="proyecto en-curso" id="ruta58" data-anio="2026" data-tecnologia="threejs">
-          <h4>Ruta 58 <mark>En curso</mark></h4>
+        <article class="proyecto tarjeta-proyecto tarjeta-destacada en-curso" id="ruta58" data-anio="2026" data-tecnologia="threejs">
+          <h4>Ruta 58 <mark class="insignia">En curso</mark></h4>
           <figure>
             <img src="img/proyecto-ruta58.jpg" alt="Personaje caminando por una avenida de Canning con el minimapa abajo a la izquierda" width="256" height="144" loading="lazy">
             <figcaption>Una avenida de Canning recreada a escala real</figcaption>
@@ -223,7 +228,7 @@
             jugadores. Aprendí a trabajar con gráficos 3D, física y
             comunicación en tiempo real con WebSockets.
           </p>
-          <ul>
+          <ul class="etiquetas">
             <li>JavaScript</li>
             <li>Three.js</li>
             <li>Rapier (motor de física)</li>
@@ -232,8 +237,8 @@
           </ul>
         </article>
 
-        <article class="proyecto en-curso" id="signlens" data-anio="2026" data-tecnologia="python">
-          <h4>SignLens <mark>En curso</mark></h4>
+        <article class="proyecto tarjeta-proyecto en-curso" id="signlens" data-anio="2026" data-tecnologia="python">
+          <h4>SignLens <mark class="insignia">En curso</mark></h4>
           <figure>
             <img src="img/proyecto-signlens.jpg" alt="Pantalla de cursos de SignLens con los niveles de vocales, consonantes y palabras" width="256" height="160" loading="lazy">
             <figcaption>Los cursos de SignLens, del deletreo a las primeras palabras</figcaption>
@@ -247,7 +252,7 @@
             artificial para detectar las manos y a diseñar una interfaz pensada
             primero para el móvil.
           </p>
-          <ul>
+          <ul class="etiquetas">
             <li>Python</li>
             <li>MediaPipe y OpenCV</li>
             <li>HTML, CSS y JavaScript</li>
@@ -255,8 +260,8 @@
           </ul>
         </article>
 
-        <article class="proyecto en-curso" id="francos-fichaje" data-anio="2026" data-tecnologia="python">
-          <h4>Francos 2.0: fichaje con la cara <mark>En curso</mark></h4>
+        <article class="proyecto tarjeta-proyecto en-curso" id="francos-fichaje" data-anio="2026" data-tecnologia="python">
+          <h4>Francos 2.0: fichaje con la cara <mark class="insignia">En curso</mark></h4>
           <figure>
             <img src="img/proyecto-francos-fichaje.jpg" alt="Pantalla de fichaje que reconoce la cara de una empleada de prueba y la saluda por su nombre" width="256" height="286" loading="lazy">
             <figcaption>El fichaje reconoce la cara y saluda al empleado</figcaption>
@@ -270,7 +275,7 @@
             código de un solo uso. Aprendí reconocimiento facial y a pensar
             primero en la privacidad de los empleados.
           </p>
-          <ul>
+          <ul class="etiquetas">
             <li>Python</li>
             <li>Reconocimiento facial</li>
             <li>Red local con vinculación por código</li>
@@ -278,10 +283,10 @@
         </article>
       </section>
 
-      <section id="datos">
+      <section class="proyectos" id="datos">
         <h3>Datos</h3>
 
-        <article class="proyecto" id="pentaho-mcp" data-anio="2026" data-tecnologia="java">
+        <article class="proyecto tarjeta-proyecto" id="pentaho-mcp" data-anio="2026" data-tecnologia="java">
           <h4>Pentaho Live</h4>
           <figure>
             <img src="img/proyecto-pentaho-mcp.jpg" alt="Transformación de Pentaho Spoon con los pasos de carga de la tabla de hechos de ventas" width="256" height="157" loading="lazy">
@@ -296,18 +301,18 @@
             Además documenta cada transformación en un informe. Es de código
             abierto y fue mi primer proyecto publicado para cualquiera.
           </p>
-          <ul>
+          <ul class="etiquetas">
             <li>Java</li>
             <li>Pentaho Data Integration 9.4</li>
             <li>Model Context Protocol (MCP)</li>
           </ul>
-          <p>
+          <p class="tarjeta-enlace">
             <a href="https://github.com/IvI2511/pentaho-mcp" target="_blank" rel="noopener">Ver el repositorio de Pentaho Live en GitHub</a>
           </p>
         </article>
 
-        <article class="proyecto en-curso" id="aruba" data-anio="2026" data-tecnologia="python">
-          <h4>Aruba Data Explorer <mark>En curso</mark></h4>
+        <article class="proyecto tarjeta-proyecto en-curso" id="aruba" data-anio="2026" data-tecnologia="python">
+          <h4>Aruba Data Explorer <mark class="insignia">En curso</mark></h4>
           <figure>
             <img src="img/proyecto-aruba.jpg" alt="Mapa 3D de una zona de Aruba con una calle cortada marcada y el tráfico desviado" width="256" height="160" loading="lazy">
             <figcaption>El gemelo digital de Aruba mostrando una calle cortada</figcaption>
@@ -321,21 +326,21 @@
             Aprendí a trabajar con datos sucios de verdad y a contar lo que
             dicen a alguien que no es técnico.
           </p>
-          <ul>
+          <ul class="etiquetas">
             <li>Python y pandas</li>
             <li>Apache Spark</li>
             <li>MySQL (modelo en estrella)</li>
             <li>JavaScript (mapa 3D)</li>
           </ul>
-          <p>
+          <p class="tarjeta-enlace">
             <a href="https://proyectobigdata1.idcstudios.com" target="_blank" rel="noopener">Abrir Aruba Data Explorer</a>
           </p>
         </article>
       </section>
 
-      <section id="como-trabajo">
+      <section class="como-trabajo" id="como-trabajo">
         <h3>Cómo trabajo</h3>
-        <ol>
+        <ol class="pasos">
           <li>Escucho a quien va a usar la aplicación y anoto qué problema tiene que resolver.</li>
           <li>
             Diseño antes de programar:
@@ -353,7 +358,8 @@
 
       <section id="resumen">
         <h3>Resumen de proyectos</h3>
-        <table>
+        <div class="tabla-desplazable">
+        <table class="tabla">
           <caption>Todos mis proyectos</caption>
           <thead>
             <tr>
@@ -382,17 +388,19 @@
             </tr>
           </tfoot>
         </table>
+        </div>
       </section>
     </main>
 
-    <footer>
-      <address>
+    <footer class="pie">
+      <div class="contenedor pie-interior">
+      <address class="pie-contacto">
         <a href="mailto:castaivi@gmail.com?subject=Contacto%20desde%20tu%20portfolio">
           <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
           Escríbeme a castaivi@gmail.com
         </a>
       </address>
-      <ul>
+      <ul class="redes">
         <li><p>
           <a href="https://github.com/IvI2511" target="_blank" rel="noopener">
             <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
@@ -406,7 +414,8 @@
           </a>
         </p></li>
       </ul>
-      <p><small>© 2026 Iván Castaño. Todos los derechos reservados.</small></p>
+      <p class="pie-legal"><small>© 2026 Iván Castaño. Todos los derechos reservados.</small></p>
+      </div>
     </footer>
   </body>
 </html>
